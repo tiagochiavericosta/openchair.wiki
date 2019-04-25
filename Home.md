@@ -1,11 +1,6 @@
 Welcome to the openchair wiki!
-# ![Logo](Logo.png)
-
-Este projeto é uma cadeira de rodas semelhante a utilizada pelo famoso fisico Stephen Hawking. De código aberto, livre distribuição e gratuito, esta cadeira funciona por meio de movimentos faciais e comando de voz. Pode ser instalado, mesmo por pessoas leigas em informática, em um raspiberry pi 3, notebook ou Computador de mesa, juntamente com alguns componentes eletrônicos comuns e fáceis de encontrar.  
-
-This design is a wheelchair style used by famous physicist Stephen Hawking. Open source, this chair works by means of facial movements and voice command. It can be installed by lay people on a notebook or PC and some electronic components.
-
-## Objetivo Geral
+# Baixar e instalar
+# Objetivo Geral
 
 O objetivo principal do projeto é desenvolver uma cadeira de rodas gerenciada por uma assistente virtual, responsável pela interface-homem-maquina e que deverá acionar a cadeira por voz ou movimentos faciais. Quase todo o projeto deverá ser de código aberto. Este projetó contará com o apoio da Universidade de São Paulo, que deverá disponibilizar um protótipo dentro de aproximadamente 1 ano.
 
